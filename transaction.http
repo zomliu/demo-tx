@@ -1,0 +1,39 @@
+### GET request to example server
+POST http://localhost:8080/account/login
+Content-Type: application/json
+
+{
+  "userId": "zzz@gmail.com",
+  "password": "this-is-password",
+  "ticket": "ticket"
+}
+
+### check exist
+GET http://localhost:8080/account/user/zzz@gmail.com/check_exist
+
+### register
+POST http://localhost:8080/account/register
+Content-Type: application/json
+
+{
+  "userId": "bbbb@gmail.com",
+  "password": "this-is-password",
+  "ticket": "ticket"
+}
+
+### balance
+GET http://localhost:8080/account/7400752901125050368/balance
+Authorization: Basic 7400752901125050368:ffGWqq35Bz0YC06Eqnaf5/SqNBXz7AjVAWFcGPqg/EM=
+
+### Transfer
+POST http://localhost:8080/account/transfer
+Content-Type: application/json
+Authorization: Basic 7400752901125050368:ffGWqq35Bz0YC06Eqnaf5/SqNBXz7AjVAWFcGPqg/EM=
+
+{
+  "fromAccountId": 7400752901125050368,
+  "toAccountId": 7400834149013000192,
+  "amount": 100,
+  "businessId": "019ad470-bd1c-78d0-90e4-76ed9b925729"
+}
+
