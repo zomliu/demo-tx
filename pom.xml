@@ -16,9 +16,9 @@
     <modules>
         <module>launcher</module>
         <module>transaction</module>
-        <module>order</module>
         <module>model</module>
         <module>common</module>
+        <module>event</module>
     </modules>
 
     <!-- Spring Boot Parent -->

@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Test;
 import org.leon.account.common.HmacUtils;
 import org.leon.account.common.PasswordUtil;
 import org.leon.account.common.UUIDv7Generator;
+import org.leon.account.event.service.EventService;
 import org.leon.account.mapper.AccountMapper;
 import org.leon.account.mapper.TransactionMapper;
 import org.leon.account.model.Account;

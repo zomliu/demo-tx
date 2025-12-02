@@ -37,3 +37,31 @@ Authorization: Basic 7400752901125050368:ffGWqq35Bz0YC06Eqnaf5/SqNBXz7AjVAWFcGPq
   "businessId": "019ad470-bd1c-78d0-90e4-76ed9b925729"
 }
 
+### event - create
+POST http://localhost:8080/event/create
+Content-Type: application/json
+
+{
+  "event": {
+    "title": "喜欢的音乐类型",
+    "description": "统计大众的音乐偏好"
+  },
+  "options": [
+    {"optionText": "摇滚"},
+    {"optionText": "蓝调"},
+    {"optionText": "流行"}
+  ]
+}
+
+### event - statistic
+GET http://localhost:8080/event/1/stat
+
+### event - make choice
+POST http://localhost:8080/event/vote
+Content-Type: application/json
+
+{
+  "eventId": 1,
+  "optionId": 3,
+  "userId": 1015
+}
